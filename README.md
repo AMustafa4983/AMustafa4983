@@ -15,7 +15,6 @@ Passionate about solving complex problems with elegant solutions.
 - Python  
 
 ### 📫 Contact
-- Email: abdelrahman@redbluelab.com  
 - Website: [My Website](https://sites.google.com/view/amustafa4983)  
 - Medium: [Medium Articles](https://medium.com/@AMustafa4983)  
 
